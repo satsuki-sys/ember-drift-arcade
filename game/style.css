@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070818;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Avenir Next", "Segoe UI", Verdana, sans-serif;
+  color: #cfd2ff;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 10px;
+  background: #0a0c26;
+  box-shadow:
+    0 0 0 1px rgba(140, 150, 255, 0.25),
+    0 0 48px rgba(255, 170, 60, 0.12),
+    0 24px 64px rgba(0, 0, 0, 0.6);
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #7d82b8;
+  text-align: center;
+}
